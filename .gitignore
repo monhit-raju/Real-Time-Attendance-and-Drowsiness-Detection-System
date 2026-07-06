@@ -1,0 +1,14 @@
+# Large model file
+Code/shape_predictor_68_face_landmarks.dat
+
+# Training data
+Code/TrainingImage/
+Code/TrainingImageLabel/
+Code/TestImage/
+
+# Attendance CSV files
+Code/Attendance/
+
+# Python cache
+__pycache__/
+*.pyc
